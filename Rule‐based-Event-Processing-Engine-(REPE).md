@@ -1,9 +1,9 @@
-🎯 Mục tiêu
-Thiết kế một Rule Engine chạy nền – chuyên nhận input từ các nguồn, áp dụng tập hợp quy tắc có thể cấu hình, và thực thi hành động tương ứng (ví dụ: alert, log, trigger command). Tương tự như các hệ thống automation rule như trong home automation, log monitoring, financial triggers, v.v.
-
 <html>
 <body>
-<!--StartFragment--><h2 data-start="744" data-end="770">🧩 <strong data-start="750" data-end="770">Tính năng chính:</strong></h2>
+<!--StartFragment--><h2 data-start="414" data-end="432">🎯 <strong data-start="420" data-end="432">Mục tiêu</strong></h2>
+<p data-start="433" data-end="737">Thiết kế một <strong data-start="446" data-end="461">Rule Engine</strong> chạy nền – chuyên nhận <strong data-start="485" data-end="507">input từ các nguồn</strong>, áp dụng tập hợp <strong data-start="525" data-end="552">quy tắc có thể cấu hình</strong>, và thực thi hành động tương ứng (ví dụ: alert, log, trigger command). Tương tự như các hệ thống automation rule như trong <strong data-start="676" data-end="731">home automation, log monitoring, financial triggers</strong>, v.v.</p>
+<hr data-start="739" data-end="742">
+<h2 data-start="744" data-end="770">🧩 <strong data-start="750" data-end="770">Tính năng chính:</strong></h2>
 <ol data-start="771" data-end="1097">
 <li data-start="771" data-end="842">
 <p data-start="774" data-end="842"><strong data-start="774" data-end="791">Input Sources</strong>: Có thể từ file, socket, REST API, timer (polling)</p>
@@ -75,4 +75,3 @@ constexpr if / structured bindings | Tối ưu hóa logic xử lý
 </div></div><!--EndFragment-->
 </body>
 </html>
-
