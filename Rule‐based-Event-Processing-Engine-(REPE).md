@@ -1,0 +1,2 @@
+🎯 Mục tiêu
+Thiết kế một Rule Engine chạy nền – chuyên nhận input từ các nguồn, áp dụng tập hợp quy tắc có thể cấu hình, và thực thi hành động tương ứng (ví dụ: alert, log, trigger command). Tương tự như các hệ thống automation rule như trong home automation, log monitoring, financial triggers, v.v.
